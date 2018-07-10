@@ -1,4 +1,4 @@
 Welcome to the w-siteFactory wiki!
 
 Bonjour,
-Pour plus d'informations sur l'utilisation de la librairie [[http://w-sitefactory.org|w-siteFactory ...]]
+Pour plus d'informations sur l'utilisation de la librairie [[w-siteFactory ... | http://w-sitefactory.org]]
